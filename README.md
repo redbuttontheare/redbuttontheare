@@ -1,9 +1,17 @@
+## Hello there!
 <p align="center">
-  <img src="Hi.png" alt="Hi!">
+  <img src="l19.png" alt="My favourite project">
 </p>
 
-### Main project
-
-<p align="center">
-  <img src="project.asm.png" alt="Assembler">
-</p>
+## Programing languages what i know:
+### C
+### C++
+### Lua
+### Bash
+### Python
+### Assembler
+## My computer:
+### Kenrel: Linux
+### RAM: 16GB
+### Linux distribution: Kubuntu
+### SSD: 700GB
